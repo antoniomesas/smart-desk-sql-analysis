@@ -56,8 +56,8 @@ Recomendaciones: reforzar soporte, logística y stock en los cierres, incentivar
 ## Contenido del repositorio
 
 - `README.md`: este documento
-- `informe/`: informe completo con consultas, tablas de resultados y gráficos (PDF)
-- `sql/smart_desk_consultas.sql`: todas las consultas, separadas por secciones (chequeos de integridad, las cuatro preguntas y el caso práctico)
+- `informe_smart_desk.pdf`: informe completo con consultas, tablas de resultados y gráficos
+- `smart_desk_consultas.sql`: todas las consultas, separadas por secciones (chequeos de integridad, las cuatro preguntas y el caso práctico)
 
 ## Autor
 
